@@ -17,9 +17,6 @@ export default function Footer() {
               <li><a href="/about/">About</a></li>
               <li><a href="/services/">Services</a></li>
               <li><a href="/#contact">Contact</a></li>
-              <li><a href="/cookie-policy/">Cookie Policy</a></li>
-              <li><a href="/privacy-policy/">Privacy Policy</a></li>
-              <li><a href="/terms-and-conditions/">Terms &amp; Conditions</a></li>
             </ul>
           </div>
           <div>
@@ -29,6 +26,14 @@ export default function Footer() {
               <li><a href="/family-law-seo-services/">Family Law Services</a></li>
               <li><a href="/personal-injury-law-seo-services/">Personal Injury Law Services</a></li>
               <li><a href="/real-estate-law-seo-services/">Real Estate Law SEO Services</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Policies</h3>
+            <ul>
+              <li><a href="/cookie-policy/">Cookie Policy</a></li>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions/">Terms &amp; Conditions</a></li>
             </ul>
           </div>
           <div>

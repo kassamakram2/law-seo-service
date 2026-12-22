@@ -11,7 +11,7 @@ export const REAL_ESTATE_MARKUP = `<div class="breadcrumb-wrap">
       <a class="btn btn-primary" href="/#contact">Request a Free SEO Audit</a>
     </div>
     <div class="hero-photo reveal">
-      <img src="https://lirp.cdn-website.com/beb04a65/dms3rep/multi/opt/Gemini_Generated_Image_ioq7emioq7emioq7-640w.jpg" data-fallback-src="https://idx-acnt-ihouseprd.b-cdn.net/AR1071343/file_manager/What%20is%20a%20real%20estate%20attorney.jpg" alt="Real estate attorney consulting with clients in a professional office">
+      <img src="/seo-for-real-estate-lawyers.webp" data-fallback-src="https://idx-acnt-ihouseprd.b-cdn.net/AR1071343/file_manager/What%20is%20a%20real%20estate%20attorney.jpg" alt="Real estate attorney consulting with clients in a professional office">
     </div>
   </div>
 </section>

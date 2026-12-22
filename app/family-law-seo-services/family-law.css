@@ -1,0 +1,497 @@
+.family-law-page {
+  --navy: #15324f;
+  --navy2: #0b2237;
+  --teal: #087e8b;
+  --teal2: #0fa1ad;
+  --light: #f5f7fa;
+  --white: #fff;
+  --ink: #1c3449;
+  --muted: #607589;
+  --line: #dce6ed;
+  --soft: #eaf6f7;
+  --shadow: 0 22px 60px rgba(21, 50, 79, 0.1);
+  --radius: 18px;
+  --max: 1200px;
+}
+.family-law-page * {
+  box-sizing: border-box;
+}
+.family-law-page {
+  scroll-behavior: smooth;
+}
+.family-law-page {
+  margin: 0;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.72;
+}
+.family-law-page a {
+  color: inherit;
+  text-decoration: none;
+}
+.family-law-page img {
+  display: block;
+  max-width: 100%;
+}
+.family-law-page .container {
+  width: min(var(--max), calc(100% - 40px));
+  margin-inline: auto;
+}
+.family-law-page .section {
+  padding: 84px 0;
+}
+.family-law-page h1,
+.family-law-page h2,
+.family-law-page h3 {
+  margin: 0;
+  color: var(--navy);
+  line-height: 1.13;
+}
+.family-law-page h1 {
+  font-size: clamp(46px, 5.7vw, 68px);
+  letter-spacing: -0.045em;
+}
+.family-law-page h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  letter-spacing: -0.035em;
+}
+.family-law-page h3 {
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+.family-law-page p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+.family-law-page .lead {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #4d6377;
+}
+.family-law-page .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 0 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 850;
+  transition: 0.25s;
+}
+.family-law-page .btn:hover {
+  transform: translateY(-2px);
+}
+.family-law-page .btn-primary {
+  background: var(--teal);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(8, 126, 139, 0.22);
+}
+.family-law-page .btn-primary:hover {
+  background: #066f79;
+}
+
+/* Breadcrumb */
+.family-law-page .breadcrumb-wrap {
+  border-bottom: 1px solid var(--line);
+}
+.family-law-page .breadcrumb {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: #7b8ea0;
+  white-space: nowrap;
+  overflow: auto;
+}
+.family-law-page .breadcrumb b {
+  color: var(--navy);
+}
+
+/* Hero */
+.family-law-page .hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 10% 12%,
+      rgba(8, 126, 139, 0.09),
+      transparent 27%
+    ),
+    linear-gradient(180deg, #fafcfd, #f4f7f9);
+}
+.family-law-page .hero-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 70px;
+  align-items: center;
+  min-height: 640px;
+  padding: 58px 0 72px;
+}
+.family-law-page .hero-copy .eyebrow {
+  margin-bottom: 14px;
+}
+.family-law-page .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 850;
+}
+.family-law-page .eyebrow:before {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: var(--teal);
+}
+.family-law-page .hero-copy h1 {
+  margin-bottom: 22px;
+}
+.family-law-page .hero-copy .btn {
+  margin-top: 28px;
+}
+.family-law-page .hero-photo {
+  border-radius: 28px 28px 90px 28px;
+  overflow: hidden;
+  aspect-ratio: 4/4.25;
+  box-shadow: var(--shadow);
+  background: #dfe8ed;
+}
+.family-law-page .hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Get found */
+.family-law-page .split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 58px;
+  align-items: center;
+}
+.family-law-page .copy h2 {
+  margin-bottom: 22px;
+}
+.family-law-page .copy p + p {
+  margin-top: 16px;
+}
+.family-law-page .support-photo {
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  aspect-ratio: 4/3;
+}
+.family-law-page .support-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Why */
+.family-law-page .why {
+  background: var(--light);
+}
+.family-law-page .why-intro {
+  max-width: 960px;
+  margin-bottom: 38px;
+}
+.family-law-page .why-intro h2 {
+  margin-bottom: 22px;
+}
+.family-law-page .why-intro p + p {
+  margin-top: 16px;
+}
+.family-law-page .benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.family-law-page .benefit {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px;
+  min-height: 210px;
+}
+.family-law-page .benefit-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--soft);
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+.family-law-page .benefit h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+.family-law-page .benefit p {
+  font-size: 15px;
+}
+.family-law-page .closing-note {
+  margin-top: 28px;
+  max-width: 920px;
+  padding: 20px 22px;
+  border-left: 4px solid var(--teal);
+  background: #fff;
+  border-radius: 0 12px 12px 0;
+}
+
+/* Strategy */
+.family-law-page .strategy-head {
+  max-width: 960px;
+  margin-bottom: 38px;
+}
+.family-law-page .strategy-head h2 {
+  margin-bottom: 18px;
+}
+.family-law-page .strategy-head p + p {
+  margin-top: 14px;
+}
+.family-law-page .strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.family-law-page .strategy-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px;
+  position: relative;
+}
+.family-law-page .strategy-no {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  color: var(--teal);
+  margin-bottom: 18px;
+}
+.family-law-page .strategy-card h3 {
+  margin-bottom: 14px;
+}
+.family-law-page .strategy-card p {
+  font-size: 15px;
+}
+.family-law-page .keyword-card {
+  grid-column: 1/-1;
+  background: linear-gradient(180deg, #f8fbfc, #fff);
+}
+.family-law-page .funnel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+.family-law-page .stage {
+  position: relative;
+  border-radius: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.family-law-page .stage b {
+  display: block;
+  color: var(--navy);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.family-law-page .stage ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #617589;
+  font-size: 13px;
+}
+.family-law-page .stage p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+.family-law-page .stage:after {
+  content: "→";
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--teal);
+  font-weight: 900;
+  background: #fff;
+  padding: 2px;
+}
+.family-law-page .stage:last-child:after {
+  display: none;
+}
+
+/* Results */
+.family-law-page .results {
+  background: var(--light);
+}
+.family-law-page .results-head {
+  max-width: 820px;
+  margin-bottom: 36px;
+}
+.family-law-page .result-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.family-law-page .result {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 26px;
+  min-height: 245px;
+}
+.family-law-page .result-num {
+  font-size: 34px;
+  font-weight: 900;
+  color: var(--teal);
+  line-height: 1;
+  margin-bottom: 18px;
+}
+.family-law-page .result h3 {
+  font-size: 18px;
+  margin-bottom: 11px;
+}
+.family-law-page .result p {
+  font-size: 14px;
+}
+
+/* Closing */
+.family-law-page .close {
+  background: var(--navy2);
+  position: relative;
+  overflow: hidden;
+}
+.family-law-page .close:after {
+  content: "";
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  border-radius: 50%;
+  right: -170px;
+  top: -230px;
+  background: radial-gradient(circle, rgba(8, 126, 139, 0.28), transparent 70%);
+}
+.family-law-page .close-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 930px;
+}
+.family-law-page .close h2 {
+  color: #fff;
+  margin-bottom: 22px;
+}
+.family-law-page .close p {
+  color: #d7e1e9;
+  font-size: 17px;
+}
+.family-law-page .close p + p {
+  margin-top: 16px;
+}
+.family-law-page .close .btn {
+  margin-top: 28px;
+}
+
+/* Motion */
+.family-law-page .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: 0.65s ease;
+}
+.family-law-page .reveal.in {
+  opacity: 1;
+  transform: none;
+}
+.family-law-page .stagger > * {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: 0.55s ease;
+}
+.family-law-page .stagger.in > * {
+  opacity: 1;
+  transform: none;
+}
+.family-law-page .stagger.in > *:nth-child(2) {
+  transition-delay: 0.07s;
+}
+.family-law-page .stagger.in > *:nth-child(3) {
+  transition-delay: 0.14s;
+}
+.family-law-page .stagger.in > *:nth-child(4) {
+  transition-delay: 0.21s;
+}
+
+@media (max-width: 1120px) {
+  .family-law-page .hero-grid,
+  .family-law-page .split {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .family-law-page .hero-photo,
+  .family-law-page .support-photo {
+    max-width: 720px;
+  }
+  .family-law-page .result-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .family-law-page .container {
+    width: min(var(--max), calc(100% - 28px));
+  }
+  .family-law-page .section {
+    padding: 66px 0;
+  }
+  .family-law-page .hero-grid {
+    padding: 42px 0 58px;
+  }
+  .family-law-page .benefit-grid,
+  .family-law-page .strategy-grid,
+  .family-law-page .result-grid {
+    grid-template-columns: 1fr;
+  }
+  .family-law-page .keyword-card {
+    grid-column: auto;
+  }
+  .family-law-page .funnel {
+    grid-template-columns: 1fr;
+  }
+  .family-law-page .stage:after {
+    content: "↓";
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: -17px;
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .family-law-page {
+    scroll-behavior: auto;
+  }
+  .family-law-page .reveal,
+  .family-law-page .stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -382,24 +382,66 @@ export const HOME_MARKUP = `<main id="top">
 
   <section class="section proof">
     <div class="container proof-grid">
-      <article class="case reveal">
-        <h2>"Divorce Attorney in Chicago!"</h2>
-        <p>
-          Boosted rankings for "divorce attorney in Chicago" from page 5 to #1,
-          resulting in a 250% increase in organic leads within six months.
-        </p>
-        <div class="metric">
-          <b>250%</b>
-          <p>increase in organic leads within six months.</p>
+      <article class="case-study reveal">
+        <header class="case-study-head">
+          <div>
+            <div class="case-study-kicker">Family law case study</div>
+            <h2>Divorce Attorney<br />in Chicago!</h2>
+          </div>
+          <p>
+            Boosted rankings for "divorce attorney in Chicago" from page 5
+            to #1, resulting in a 250% increase in organic leads within six
+            months.
+          </p>
+        </header>
+
+        <div class="case-study-dashboard">
+          <div class="case-search"><span>⌕</span> divorce attorney in Chicago</div>
+          <div class="case-rankings">
+            <div class="case-before">
+              <small>Before SEO</small>
+              <strong>Page 5</strong>
+              <span>Search ranking</span>
+            </div>
+            <div class="case-rank-arrow">→</div>
+            <div class="case-after">
+              <small>After SEO</small>
+              <strong>#1</strong>
+              <span>Search ranking</span>
+            </div>
+          </div>
+          <div class="case-growth">
+            <div class="case-growth-value">
+              <strong>250<span>%</span></strong>
+              <b>Increase in<br />organic leads</b>
+            </div>
+            <div class="case-growth-chart">
+              <div class="case-chart-row">
+                <span>Before</span>
+                <i><b class="case-bar-before"></b></i>
+                <em>1×</em>
+              </div>
+              <div class="case-chart-row">
+                <span>After</span>
+                <i><b class="case-bar-after"></b></i>
+                <em>3.5×</em>
+              </div>
+            </div>
+            <p>Relative lead volume based on reported growth.</p>
+          </div>
         </div>
+
+        <footer class="case-study-footer">
+          <div class="case-client">
+            <span>JD</span>
+            <div><strong>John Doe</strong><small>CEO, Smith &amp; Associates Family Law Firm.</small></div>
+          </div>
+          <div class="case-duration">
+            <span>◷</span>
+            <div><strong>6 months</strong><small>Results achieved</small></div>
+          </div>
+        </footer>
       </article>
-      <aside class="testimonial reveal">
-        <div class="quote">John Doe</div>
-        <div class="person">
-          <b>John Doe</b
-          ><span>CEO, Smith &amp; Associates Family Law Firm.</span>
-        </div>
-      </aside>
     </div>
   </section>
 

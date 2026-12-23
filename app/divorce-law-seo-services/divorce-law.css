@@ -50,17 +50,17 @@
 }
 
 .divorce-law-page h1 {
-  font-size: clamp(42px, 5.7vw, 66px);
+  font-size: clamp(40px, calc(5.7vw - 2px), 64px);
       
 }
 
 .divorce-law-page h2 {
-  font-size: clamp(32px, 3.9vw, 45px);
+  font-size: clamp(30px, calc(3.9vw - 2px), 43px);
      
 }
 
 .divorce-law-page h3 {
-  font-size: 22px;
+  font-size: 20px;
 }
 
 .divorce-law-page p {

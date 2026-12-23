@@ -46,23 +46,23 @@
 }
 
 .terms-page h1 {
-  font-size: clamp(42px, 5.7vw, 66px);
+  font-size: clamp(40px, calc(5.7vw - 2px), 64px);
       letter-spacing: -.045em
 }
 
 .terms-page h2 {
-  font-size: clamp(32px, 3.9vw, 45px);
+  font-size: clamp(30px, calc(3.9vw - 2px), 43px);
       letter-spacing: -.035em
 }
 
 .terms-page h3 {
-  font-size: 20px
+  font-size: 18px
 }
 
 .terms-page p {
   margin: 0;
   color: var(--muted);
-  font-size: 16px
+  font-size: 14px
 }
 
 .terms-page ul {
@@ -192,7 +192,7 @@
 }
 
 .terms-page .hero-copy p {
-  font-size: 18px;
+  font-size: 16px;
   max-width: 650px
 }
 
@@ -878,7 +878,7 @@
   }
 
   .terms-page .hero-copy p {
-    font-size: 16px
+    font-size: 14px
   }
 
   .terms-page .terms-visual {

@@ -44,23 +44,23 @@
 }
 
 .privacy-policy-page h1 {
-  font-size: clamp(42px, 5.7vw, 66px);
+  font-size: clamp(40px, calc(5.7vw - 2px), 64px);
       letter-spacing: -.045em
 }
 
 .privacy-policy-page h2 {
-  font-size: clamp(32px, 3.9vw, 45px);
+  font-size: clamp(30px, calc(3.9vw - 2px), 43px);
       letter-spacing: -.035em
 }
 
 .privacy-policy-page h3 {
-  font-size: 20px
+  font-size: 18px
 }
 
 .privacy-policy-page p {
   margin: 0;
   color: var(--muted);
-  font-size: 16px
+  font-size: 14px
 }
 
 .privacy-policy-page ul {
@@ -181,7 +181,7 @@
 
 .privacy-policy-page .hero-copy p {
   color: #D7E4EC;
-  font-size: 19px;
+  font-size: 17px;
   max-width: 620px
 }
 
@@ -251,12 +251,12 @@
 }
 
 .privacy-policy-page .hero-card h3 {
-  font-size: 22px;
+  font-size: 20px;
   margin-bottom: 12px
 }
 
 .privacy-policy-page .hero-card p {
-  font-size: 14px
+  font-size: 12px
 }
 
 .privacy-policy-page .hero-card-list {
@@ -425,7 +425,7 @@
 }
 
 .privacy-policy-page .info-card h3 {
-  font-size: 18px;
+  font-size: 16px;
   margin-bottom: 10px
 }
 
@@ -485,7 +485,7 @@
 
 .privacy-policy-page .cookie-box p {
   color: #D6E2EA;
-  font-size: 14px
+  font-size: 12px
 }
 
 .privacy-policy-page .cookie-toggle {
@@ -540,12 +540,12 @@
 }
 
 .privacy-policy-page .share-card h3 {
-  font-size: 18px;
+  font-size: 16px;
   margin-bottom: 9px
 }
 
 .privacy-policy-page .share-card p {
-  font-size: 14px
+  font-size: 12px
 }
 
 /* paired sections */
@@ -731,7 +731,7 @@
   }
 
   .privacy-policy-page .hero-copy p {
-    font-size: 16px
+    font-size: 14px
   }
 
   .privacy-policy-page .hero-card {

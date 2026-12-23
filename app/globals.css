@@ -1,4 +1,4 @@
-@import './home.css';
+         @import './home.css';
 
 *,
 *::before,
@@ -12,6 +12,7 @@ html {
 
 body {
   margin: 0;
+  font-family: var(--font-manrope), sans-serif;
 }
 
 img {

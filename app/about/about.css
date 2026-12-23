@@ -82,28 +82,28 @@
     }
 
     .about-page h1 {
-      font-size: clamp(42px, 5.7vw, 66px);
+      font-size: clamp(40px, calc(5.7vw - 2px), 64px);
       letter-spacing: -.045em
     }
 
     .about-page h2 {
-      font-size: clamp(32px, 3.9vw, 45px);
+      font-size: clamp(30px, calc(3.9vw - 2px), 43px);
       letter-spacing: -.035em
     }
 
     .about-page h3 {
-      font-size: 22px;
+      font-size: 20px;
       letter-spacing: -.02em
     }
 
     .about-page p {
       margin: 0;
       color: var(--muted);
-      font-size: 17px
+      font-size: 15px
     }
 
     .about-page .lead {
-      font-size: 18px;
+      font-size: 16px;
       line-height: 1.8;
       color: #4C6278
     }
@@ -518,7 +518,7 @@
 
     .about-page .mission p {
       color: #D7E2EB;
-      font-size: 20px;
+      font-size: 18px;
       line-height: 1.75
     }
 
@@ -580,7 +580,7 @@
     }
 
     .about-page .service-card h3 {
-      font-size: 20px
+      font-size: 18px
     }
 
     /* PROCESS */
@@ -603,7 +603,7 @@
     .about-page .process-tag {
       max-width: 330px;
       color: #698094;
-      font-size: 14px
+      font-size: 12px
     }
 
     .about-page .process-grid {
@@ -669,7 +669,7 @@
     }
 
     .about-page .process-card p {
-      font-size: 15px;
+      font-size: 13px;
       line-height: 1.72;
       position: relative;
       z-index: 1
@@ -739,12 +739,12 @@
     }
 
     .about-page .why-card h3 {
-      font-size: 19px;
+      font-size: 17px;
       margin-bottom: 11px
     }
 
     .about-page .why-card p {
-      font-size: 14px
+      font-size: 12px
     }
 
     /* STATS */
@@ -783,7 +783,7 @@
     }
 
     .about-page .stats-note {
-      font-size: 13px;
+      font-size: 11px;
       color: #9FB2C2;
       margin-top: 12px
     }
@@ -986,7 +986,7 @@
       }
 
       .about-page .hero-copy .lead {
-        font-size: 16px
+        font-size: 14px
       }
 
       .about-page .hero-visual {
@@ -1021,7 +1021,7 @@
       }
 
       .about-page .mission p {
-        font-size: 18px
+        font-size: 16px
       }
 
       .about-page .service-grid,

@@ -56,24 +56,24 @@
   line-height: 1.13;
 }
 .family-law-page h1 {
-  font-size: clamp(42px, 5.7vw, 66px);
+  font-size: clamp(40px, calc(5.7vw - 2px), 64px);
       letter-spacing: -.045em
 }
 .family-law-page h2 {
-  font-size: clamp(32px, 3.9vw, 45px);
+  font-size: clamp(30px, calc(3.9vw - 2px), 43px);
       letter-spacing: -.035em
 }
 .family-law-page h3 {
-  font-size: 21px;
+  font-size: 19px;
   letter-spacing: -0.02em;
 }
 .family-law-page p {
   margin: 0;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 14px;
 }
 .family-law-page .lead {
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.8;
   color: #4d6377;
 }
@@ -241,11 +241,11 @@
   margin-bottom: 20px;
 }
 .family-law-page .benefit h3 {
-  font-size: 19px;
+  font-size: 17px;
   margin-bottom: 10px;
 }
 .family-law-page .benefit p {
-  font-size: 15px;
+  font-size: 13px;
 }
 .family-law-page .closing-note {
   margin-top: 28px;
@@ -290,7 +290,7 @@
   margin-bottom: 14px;
 }
 .family-law-page .strategy-card p {
-  font-size: 15px;
+  font-size: 13px;
 }
 .family-law-page .keyword-card {
   grid-column: 1/-1;
@@ -322,7 +322,7 @@
   font-size: 13px;
 }
 .family-law-page .stage p {
-  font-size: 13px;
+  font-size: 11px;
   margin-top: 8px;
 }
 .family-law-page .stage:after {
@@ -368,11 +368,11 @@
   margin-bottom: 18px;
 }
 .family-law-page .result h3 {
-  font-size: 18px;
+  font-size: 16px;
   margin-bottom: 11px;
 }
 .family-law-page .result p {
-  font-size: 14px;
+  font-size: 12px;
 }
 
 /* Closing */
@@ -402,7 +402,7 @@
 }
 .family-law-page .close p {
   color: #d7e1e9;
-  font-size: 17px;
+  font-size: 15px;
 }
 .family-law-page .close p + p {
   margin-top: 16px;

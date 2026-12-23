@@ -56,7 +56,7 @@ textarea {
 
     .home-page .kicker {
       font-size: 13px;
-      font-weight: 850;
+      font-weight: 750;
       letter-spacing: .13em;
       text-transform: uppercase;
       color: var(--teal);
@@ -174,7 +174,7 @@ textarea {
       display: flex;
       align-items: center;
       gap: 12px;
-      font-weight: 900;
+      font-weight: 700;
       color: var(--navy)
     }
 
@@ -311,7 +311,7 @@ textarea {
       padding: 8px 12px;
       border-radius: 999px;
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 700;
       color: #29485E
     }
 
@@ -437,7 +437,7 @@ textarea {
       padding: 14px 16px;
       box-shadow: var(--shadow);
       font-size: 13px;
-      font-weight: 850;
+      font-weight: 750;
       color: var(--navy)
     }
 
@@ -563,7 +563,7 @@ textarea {
       display: grid;
       place-items: center;
       flex: 0 0 24px;
-      font-weight: 900
+      font-weight: 700
     }
 
     .home-page .impact .closing {
@@ -605,7 +605,7 @@ textarea {
       padding: 25px;
       display: flex;
       flex-direction: column;
-      min-height: 330px;
+      min-height: 270px;
       transition: .3s;
       position: relative;
       overflow: hidden
@@ -630,7 +630,7 @@ textarea {
       right: 15px;
       top: 3px;
       font-size: 78px;
-      font-weight: 900;
+      font-weight: 700;
       color: rgba(255, 255, 255, .045);
       letter-spacing: -.07em
     }
@@ -649,7 +649,7 @@ textarea {
       margin-top: auto;
       color: #7CDBD5;
       font-size: 13px;
-      font-weight: 850;
+      font-weight: 750;
       padding-top: 18px
     }
 
@@ -672,13 +672,14 @@ textarea {
 
     .home-page .growth p {
       margin-top: 16px;
-      max-width: 850px;
+      max-width: 750px;
       font-size: 17px
     }
 
     /* process */
     .home-page .process {
-      background: #F7FAFA
+      background: #F7FAFA;
+      overflow: clip
     }
 
     .home-page .process-grid {
@@ -736,7 +737,7 @@ textarea {
       border-radius: 16px;
       display: grid;
       place-items: center;
-      font-weight: 900
+      font-weight: 700
     }
 
     .home-page .step p {
@@ -813,7 +814,7 @@ textarea {
 
     .home-page .testimonial .quote {
       font-size: 27px;
-      font-weight: 900;
+      font-weight: 700;
       line-height: 1.25;
       color: var(--navy)
     }
@@ -834,7 +835,8 @@ textarea {
     }
 
     .home-page .about {
-      background: var(--paper)
+      background: var(--paper);
+      overflow: clip
     }
 
     .home-page .about-grid {
@@ -845,10 +847,12 @@ textarea {
     }
 
     .home-page .about-art {
-      height: 570px;
+      height: 351px;
       border-radius: 34px;
       background: linear-gradient(150deg, #0D2E49, #07858C);
-      position: relative;
+      position: sticky;
+      top: 110px;
+      align-self: start;
       overflow: hidden;
       box-shadow: var(--shadow)
     }
@@ -875,7 +879,7 @@ textarea {
       border-radius: 17px;
       padding: 15px 17px;
       color: var(--navy);
-      font-weight: 850
+      font-weight: 750
     }
 
     .home-page .about-copy p {
@@ -937,24 +941,24 @@ textarea {
     .home-page .portrait:before {
       content: "";
       position: absolute;
-      width: 120px;
-      height: 120px;
+      width: 115px;
+      height: 115px;
       border-radius: 50%;
       background: rgba(10, 141, 147, .19);
       left: 50%;
-      top: 48px;
+      top: 5px;
       transform: translateX(-50%)
     }
 
     .home-page .portrait:after {
       content: "";
       position: absolute;
-      width: 220px;
-      height: 180px;
+      width: 215px;
+      height: 150px;
       border-radius: 110px 110px 22px 22px;
       background: rgba(14, 43, 70, .18);
       left: 50%;
-      bottom: -56px;
+      bottom: 5px;
       transform: translateX(-50%)
     }
 
@@ -989,7 +993,7 @@ textarea {
     .home-page .audit p {
       color: #BED1DC;
       margin-top: 16px;
-      max-width: 800px
+      max-width: 700px
     }
 
     .home-page .audit .btn {
@@ -1031,7 +1035,7 @@ textarea {
       justify-content: space-between;
       gap: 20px;
       text-align: left;
-      font-weight: 850;
+      font-weight: 750;
       color: var(--navy);
       cursor: pointer
     }
@@ -1142,7 +1146,7 @@ textarea {
 
     .home-page .field label {
       font-size: 12px;
-      font-weight: 850;
+      font-weight: 750;
       color: var(--navy)
     }
 
@@ -1266,6 +1270,10 @@ textarea {
 
       .home-page .process-intro,
 .home-page .faq-title {
+        position: static
+      }
+
+      .home-page .about-art {
         position: static
       }
 

@@ -64,7 +64,7 @@
   letter-spacing: 0.13em;
   color: var(--teal);
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 750;
 }
 
 .personal-injury-page .eyebrow:before {
@@ -119,7 +119,7 @@
   padding: 0 22px;
   border-radius: 12px;
   font-size: 14px;
-  font-weight: 850;
+  font-weight: 750;
   transition: 0.25s;
 }
 
@@ -308,7 +308,7 @@
   display: grid;
   place-items: center;
   color: var(--teal);
-  font-weight: 900;
+  font-weight: 700;
   margin-bottom: 22px;
 }
 
@@ -421,7 +421,7 @@
 .personal-injury-page .step {
   font-size: 12px;
   letter-spacing: 0.14em;
-  font-weight: 900;
+  font-weight: 700;
   color: var(--teal);
   margin-bottom: 18px;
 }
@@ -474,7 +474,7 @@
   top: 50%;
   transform: translateY(-50%);
   color: var(--teal);
-  font-weight: 900;
+  font-weight: 700;
   background: #fff;
   padding: 2px;
 }
@@ -535,7 +535,7 @@
 
 .personal-injury-page .result-mark {
   font-size: 34px;
-  font-weight: 900;
+  font-weight: 700;
   color: var(--teal);
   line-height: 1;
   margin-bottom: 22px;

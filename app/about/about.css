@@ -61,7 +61,7 @@
       text-transform: uppercase;
       letter-spacing: .13em;
       font-size: 12px;
-      font-weight: 800;
+      font-weight: 700;
       color: var(--teal)
     }
 
@@ -302,7 +302,7 @@
       letter-spacing: .12em;
       color: #8597A8;
       font-size: 10px;
-      font-weight: 800
+      font-weight: 700
     }
 
     .about-page .float-card strong {
@@ -575,7 +575,7 @@
       color: var(--teal);
       display: grid;
       place-items: center;
-      font-weight: 900;
+      font-weight: 700;
       margin-bottom: 28px
     }
 
@@ -648,7 +648,7 @@
 
     .about-page .step-no {
       font-size: 14px;
-      font-weight: 900;
+      font-weight: 700;
       letter-spacing: .16em;
       color: var(--teal);
       margin-bottom: 40px;
@@ -732,7 +732,7 @@
     }
 
     .about-page .why-num {
-      font-weight: 900;
+      font-weight: 700;
       color: #B7C5D1;
       font-size: 12px;
       letter-spacing: .1em
@@ -820,7 +820,7 @@
       font-size: 13px;
       text-transform: uppercase;
       letter-spacing: .08em;
-      font-weight: 800
+      font-weight: 700
     }
 
     /* CTA */

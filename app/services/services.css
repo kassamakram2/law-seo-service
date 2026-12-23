@@ -56,7 +56,7 @@
   gap: 10px;
   color: var(--teal);
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
@@ -113,7 +113,7 @@
   padding: 0 22px;
   border-radius: 12px;
   font-size: 14px;
-  font-weight: 850;
+  font-weight: 750;
   transition: 0.25s ease;
 }
 
@@ -262,7 +262,7 @@
   display: block;
   color: #8a9baa;
   font-size: 10px;
-  font-weight: 850;
+  font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
@@ -369,13 +369,13 @@
   background: var(--soft);
   color: var(--teal);
   font-size: 18px;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .services-page .card-no {
   color: #b1c0cb;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: 0.14em;
 }
 
@@ -396,7 +396,7 @@
   padding-top: 22px;
   color: var(--teal);
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 750;
 }
 
 .services-page a.card-link:hover {
@@ -526,7 +526,7 @@
 }
 
 .services-page .cta p {
-  max-width: 850px;
+  max-width: 750px;
   margin-top: 18px;
   color: #d6e2eb;
   font-size: 17px;
@@ -598,7 +598,7 @@
   }
 
   .services-page .hero-copy {
-    max-width: 850px;
+    max-width: 750px;
   }
 
   .services-page .hero-visual {

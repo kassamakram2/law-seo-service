@@ -83,7 +83,7 @@
             padding: 0 20px;
             border-radius: 12px;
             font-size: 14px;
-            font-weight: 850;
+            font-weight: 750;
             border: 0;
             cursor: pointer
         }
@@ -168,7 +168,7 @@
             gap: 10px;
             color: #91E4EA;
             font-size: 12px;
-            font-weight: 900;
+            font-weight: 700;
             letter-spacing: .15em;
             text-transform: uppercase;
             margin-bottom: 16px
@@ -206,7 +206,7 @@
             border: 1px solid rgba(255, 255, 255, .14);
             color: #fff;
             font-size: 12px;
-            font-weight: 800
+            font-weight: 700
         }
 
         .cookie-policy-page .cookie-visual {
@@ -274,7 +274,7 @@
         .cookie-policy-page .hero-panel small {
             display: block;
             font-size: 10px;
-            font-weight: 900;
+            font-weight: 700;
             letter-spacing: .13em;
             text-transform: uppercase;
             color: #91A0AD;
@@ -321,7 +321,7 @@
             border-radius: 10px;
             color: #607589;
             font-size: 12px;
-            font-weight: 800
+            font-weight: 700
         }
 
         .cookie-policy-page .index-strip a:hover,
@@ -342,7 +342,7 @@
 
         .cookie-policy-page .intro-band .eyebrow {
             font-size: 11px;
-            font-weight: 900;
+            font-weight: 700;
             letter-spacing: .14em;
             text-transform: uppercase;
             color: var(--teal);
@@ -384,7 +384,7 @@
             display: grid;
             place-items: center;
             font-size: 12px;
-            font-weight: 900;
+            font-weight: 700;
             flex: 0 0 auto
         }
 
@@ -449,7 +449,7 @@
             border: 1px solid var(--line);
             box-shadow: 0 10px 25px rgba(21, 50, 79, .08);
             font-size: 12px;
-            font-weight: 800;
+            font-weight: 700;
             color: #5A7183
         }
 
@@ -495,7 +495,7 @@
             color: var(--teal);
             display: grid;
             place-items: center;
-            font-weight: 900;
+            font-weight: 700;
             margin-bottom: 16px
         }
 
@@ -525,7 +525,7 @@
         }
 
         .cookie-policy-page .type-name {
-            font-weight: 850;
+            font-weight: 750;
             color: var(--navy)
         }
 
@@ -543,7 +543,7 @@
             background: var(--mint);
             color: var(--teal);
             font-size: 11px;
-            font-weight: 900;
+            font-weight: 700;
             white-space: nowrap
         }
 
@@ -601,7 +601,7 @@
         .cookie-policy-page .duration-card small {
             display: block;
             color: var(--teal);
-            font-weight: 900;
+            font-weight: 700;
             letter-spacing: .12em;
             text-transform: uppercase;
             margin-bottom: 8px
@@ -848,7 +848,7 @@
         .cookie-policy-page .contact-box a {
             display: block;
             color: var(--teal);
-            font-weight: 800;
+            font-weight: 700;
             margin-top: 5px
         }
 
@@ -856,7 +856,7 @@
             position: fixed;
             right: 20px;
             bottom: 20px;
-            z-index: 900;
+            z-index: 700;
             width: 54px;
             height: 54px;
             border-radius: 50%;

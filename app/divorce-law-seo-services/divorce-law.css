@@ -100,7 +100,7 @@
 
 .divorce-law-page .eyebrow {
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 3px;
   text-transform: uppercase;
   color: #087e8b;
@@ -144,7 +144,7 @@
   background: #e5f3f3;
   color: #087e8b;
   border-radius: 12px;
-  font-weight: 800;
+  font-weight: 700;
   margin-bottom: 24px;
 }
 
@@ -206,11 +206,11 @@
   font-size: 58px;
   line-height: 1;
   color: #087e8b;
-  font-weight: 900;
+  font-weight: 700;
   margin-bottom: 20px;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .divorce-law-page .split,
   .divorce-law-page .grid,
   .divorce-law-page .three,

@@ -205,12 +205,14 @@ textarea {
       color: #3B5267
     }
 
-    .site-header .navlinks>a {
+    .site-header .navlinks>a,
+    .site-header .nav-service>a {
       padding: 28px 0;
       position: relative
     }
 
-    .site-header .navlinks>a:after {
+    .site-header .navlinks>a:after,
+    .site-header .nav-service>a:after {
       content: "";
       position: absolute;
       bottom: 20px;
@@ -221,8 +223,47 @@ textarea {
       transition: .25s
     }
 
-    .site-header .navlinks>a:hover:after {
+    .site-header .navlinks>a:hover:after,
+    .site-header .nav-service>a:hover:after {
       width: 100%
+    }
+
+    .site-header .nav-service {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 100%
+    }
+
+    .site-header .services-dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: -18px;
+      min-width: 220px;
+      padding: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      z-index: 91
+    }
+
+    .site-header .nav-service:hover .services-dropdown,
+    .site-header .nav-service:focus-within .services-dropdown {
+      display: grid
+    }
+
+    .site-header .services-dropdown a {
+      padding: 10px 12px;
+      border-radius: 10px;
+      white-space: nowrap
+    }
+
+    .site-header .services-dropdown a:hover,
+    .site-header .services-dropdown a:focus-visible {
+      background: var(--mist);
+      color: var(--teal)
     }
 
     .site-header .menu {
@@ -255,6 +296,16 @@ textarea {
       padding: 12px;
       border-bottom: 1px solid #edf2f2;
       font-weight: 750
+    }
+
+    .site-header .mobile-service-links {
+      display: grid;
+      padding-left: 14px
+    }
+
+    .site-header .mobile-service-links a {
+      font-size: 14px;
+      font-weight: 600
     }
 
     /* hero */

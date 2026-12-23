@@ -171,6 +171,7 @@ export const SERVICES_MARKUP = `<a class="skip" href="#main">Skip to content</a>
           <a
             class="card-link"
             href="https://lawseoservice.com/immigration-law-services/"
+            rel="nofollow"
           >
             Explore Immigration Law Services <span>→</span>
           </a>
@@ -225,6 +226,7 @@ export const SERVICES_MARKUP = `<a class="skip" href="#main">Skip to content</a>
           <a
             class="card-link"
             href="https://lawseoservice.com/employment-law-seo-services/"
+            rel="nofollow"
           >
             Explore Employment Law Services <span>→</span>
           </a>

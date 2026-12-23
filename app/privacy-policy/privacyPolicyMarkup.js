@@ -59,7 +59,7 @@ export const PRIVACY_POLICY_MARKUP = `<div class="progress" id="progress"></div>
         <h2>Privacy, explained clearly.</h2>
       </div>
       <div class="intro-copy">
-        <p>At Law SEO Service ("we," "our," or "us"), we respect your privacy and take the protection of personal information seriously. This Privacy Policy explains how information may be collected, used, stored, and shared when you visit <a href="https://lawseoservice.com/" style="color:var(--teal);font-weight:800">lawseoservice.com</a>, contact our team, request an SEO audit, or use our website.</p>
+        <p>At Law SEO Service ("we," "our," or "us"), we respect your privacy and take the protection of personal information seriously. This Privacy Policy explains how information may be collected, used, stored, and shared when you visit <a href="https://lawseoservice.com/" rel="nofollow" style="color:var(--teal);font-weight:800">lawseoservice.com</a>, contact our team, request an SEO audit, or use our website.</p>
         <p>By using our website, you acknowledge that you have read this Privacy Policy. Where applicable law requires consent, we will request it separately.</p>
         <div class="notice">Law SEO Service provides information about search engine optimization and digital marketing services for law firms and legal professionals. This Privacy Policy applies to information collected through our website, contact forms, audit request forms, email communications, and other interactions directly connected to this website. This policy does not automatically apply to third-party websites or platforms that may be linked from our website.</div>
       </div>
@@ -239,7 +239,7 @@ export const PRIVACY_POLICY_MARKUP = `<div class="progress" id="progress"></div>
       </div>
       <div class="contact-box">
         <strong>Law SEO Service</strong>
-        <a href="https://lawseoservice.com/">lawseoservice.com</a>
+        <a href="https://lawseoservice.com/" rel="nofollow">lawseoservice.com</a>
         <a href="mailto:contact@lawseoservice.com">contact@lawseoservice.com</a>
       </div>
     </section>

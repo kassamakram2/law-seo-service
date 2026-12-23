@@ -44,7 +44,7 @@ export const COOKIE_POLICY_MARKUP = `<div class="progress" id="progress"></div>
                     <p>At Law SEO Service, we believe visitors should understand how information is collected and used
                         when browsing our website.</p>
                     <p>This Cookie Policy explains how cookies and similar technologies may be used on <a
-                            href="https://lawseoservice.com/"
+                            href="https://lawseoservice.com/" rel="nofollow"
                             style="color:var(--teal);font-weight:800">https://lawseoservice.com/</a>, what purposes they
                         serve, and how you can manage your preferences.</p>
                     <p>We use these technologies, where applicable, to support website functionality, understand visitor
@@ -380,7 +380,7 @@ export const COOKIE_POLICY_MARKUP = `<div class="progress" id="progress"></div>
                         contact our team. For privacy-related questions, you can also review our Privacy Policy.</p>
                 </div>
                 <div class="contact-box"><strong>Law SEO Service</strong><a
-                        href="https://lawseoservice.com/">lawseoservice.com</a><a
+                        href="https://lawseoservice.com/" rel="nofollow">lawseoservice.com</a><a
                         href="mailto:contact@lawseoservice.com">contact@lawseoservice.com</a><a
                         href="/privacy-policy/">Privacy Policy</a></div>
             </section>

@@ -69,10 +69,10 @@ export const HOME_MARKUP = `<main id="top">
           let’s get your SEO right. Every day, potential clients are searching
           for the exact services your law firm provides. People are typing those
           needs into Google right now, including
-          <a href="https://lawseoservice.com/family-law-seo-services/"
+          <a href="https://lawseoservice.com/family-law-seo-services/" rel="nofollow"
             ><u>family law</u></a
           >,
-          <a href="https://lawseoservice.com/personal-injury-law-seo-services/"
+          <a href="https://lawseoservice.com/personal-injury-law-seo-services/" rel="nofollow"
             ><u>personal injury</u></a
           >, criminal defense, and whatever your specialty is.
         </p>
@@ -148,7 +148,7 @@ export const HOME_MARKUP = `<main id="top">
             targeted keywords and content that match client intent, from car
             accidents to workplace injuries.
           </p>
-          <a href="https://lawseoservice.com/personal-injury-law-seo-services/"
+          <a href="https://lawseoservice.com/personal-injury-law-seo-services/" rel="nofollow"
             >Personal injury lawyer seo services →</a
           >
         </article>
@@ -172,7 +172,7 @@ export const HOME_MARKUP = `<main id="top">
             your firm is found by families searching for reliable and proven
             legal support.
           </p>
-          <a href="https://lawseoservice.com/family-law-seo-services/"
+          <a href="https://lawseoservice.com/family-law-seo-services/" rel="nofollow"
             >Family lawyer seo Services →</a
           >
         </article>

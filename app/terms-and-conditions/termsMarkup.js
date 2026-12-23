@@ -43,7 +43,7 @@ export const TERMS_MARKUP = `<div class="progress" id="progress"></div>
         <h2>Website terms that define how the site may be used.</h2>
       </div>
       <div>
-        <p>Welcome to Law SEO Service. These Terms and Conditions ("Terms") govern your access to and use of <a href="https://lawseoservice.com/" style="color:#8DE0E7;font-weight:800">https://lawseoservice.com/</a> and the information and services made available through this website.</p>
+        <p>Welcome to Law SEO Service. These Terms and Conditions ("Terms") govern your access to and use of <a href="https://lawseoservice.com/" rel="nofollow" style="color:#8DE0E7;font-weight:800">https://lawseoservice.com/</a> and the information and services made available through this website.</p>
         <p>By accessing or using this website, you agree to these Terms. If you do not agree, please discontinue using the website.</p>
         <div class="notice">These website Terms do not replace a separate written agreement governing SEO or digital marketing services purchased from Law SEO Service. Where a signed service agreement applies, its provisions will govern the relevant client engagement in accordance with its terms.</div>
       </div>
@@ -275,7 +275,7 @@ export const TERMS_MARKUP = `<div class="progress" id="progress"></div>
       </div>
       <div class="contact-box">
         <strong>Law SEO Service</strong>
-        <a href="https://lawseoservice.com/">lawseoservice.com</a>
+        <a href="https://lawseoservice.com/" rel="nofollow">lawseoservice.com</a>
         <a href="mailto:contact@lawseoservice.com">contact@lawseoservice.com</a>
       </div>
     </section>
